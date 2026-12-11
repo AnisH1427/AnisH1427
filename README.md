@@ -80,22 +80,75 @@ if __name__ == "__main__":
   <tr>
     <td width="50px" align="center">🥇</td>
     <td>
-      <strong>First-Author Publication — LREC-COLING 2026</strong><br/>
-      Designed and implemented a transformer-based ensemble architecture for hate speech detection and sentiment analysis in low-resource Nepali multimodal memes.<br/>
-      <a href="http://lrec-conf.org/proceedings/lrec2026/workshops/chipsal/2026.chipsal-1.0.pdf">📄 Read Paper</a> &nbsp;|&nbsp; <a href="https://arxiv.org/pdf/2606.08770">📋 arXiv Preprint</a> &nbsp;|&nbsp; <a href="YOUR_CODE_REPO_HERE">💻 Code</a>
+      <strong>NepPlural: A Human-Anchored Benchmark for Persona Annotation in Nepali Migration Discourse — PlurVA-LLM @ AACL 2026</strong><br/>
+      <em>Co-author & Benchmark Development Lead</em> — Curated 2,148 code-mixed comments and a 300-comment native-annotated gold set across a four-axis persona taxonomy, auditing frontier LLM annotation protocols, abstention (F1: 0.79–0.87), and compositional steerability.<br/>
+      <a href="https://doi.org/10.18653/2026.plurvallm-1.15">📄 DOI / Paper</a> &nbsp;|&nbsp; <a href="https://github.com/AnisH1427/PluralBench-NP">💻 Code & Dataset</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50px" align="center">🥈</td>
+    <td>
+      <strong>TeamHerald@CHIPSAL 2026: Hate Speech Detection and Sentiment Analysis of Nepali Memes — CHiPSAL @ LREC 2026</strong><br/>
+      <em>Equal-Contribution Co-author</em> — Evaluated six transformer architectures and Hard/Soft Voting ensembles on OCR-extracted Nepali meme text, achieving a 15.8% relative Macro-F1 gain on three-class sentiment classification.<br/>
+      <a href="http://lrec-conf.org/proceedings/lrec2026/workshops/chipsal/2026.chipsal-1.0.pdf">📄 Read Paper</a> &nbsp;|&nbsp; <a href="https://arxiv.org/pdf/2606.08770">📋 arXiv Preprint</a> &nbsp;|&nbsp; <a href="https://doi.org/10.63317/328gg52ap2qp">🔗 DOI</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50px" align="center">📈</td>
+    <td>
+      <strong>Beyond Static DCF: ML-Enhanced Free Cash Flow Forecasting in Nepal's Hydropower Sector — Apex Journal of Business and Management (2026)</strong><br/>
+      <em>Corresponding Author</em> — Modeled 105 Nepalese hydropower firms (2010–2025) using tuned SVR with GroupKFold cross-validation, reducing FCFF forecasting MAE by 24% (20.8% → 15.8%).<br/>
+      <a href="https://doi.org/10.61274/apxc.2026.v05i02.003">📄 Read Article</a>
     </td>
   </tr>
   <tr>
     <td width="50px" align="center">🏆</td>
     <td>
       <strong>Best Computer Vision Project — ReadyTensor International Competition 2024</strong><br/>
-      Developed an award-winning multilingual OCR solution capable of recognizing English and Devanagari scripts using CRNN architectures.<br/>
-      <a href="https://app.readytensor.ai/publications/multilingual-ocr-for-devanagari-and-english-language-using-crnn-architectures-OJZPAskG780W">🔗 Project Page</a> &nbsp;|&nbsp; <a href="YOUR_OCR_CODE_REPO_HERE">💻 Code</a>
+      Developed an award-winning multilingual OCR solution capable of recognizing English and Devanagari scripts using CRNN architectures trained on IAM and 3,400 custom Devanagari text lines.<br/>
+      <a href="https://app.readytensor.ai/publications/multilingual-ocr-for-devanagari-and-english-language-using-crnn-architectures-OJZPAskG780W">🔗 Project Page</a>
     </td>
   </tr>
 </table>
 
 ---
+
+## 🔬 Ongoing & Upcoming Research
+
+* **Joint Embedding Predictive Architectures (JEPA) as World Models: A Critical Review of Latent-Space Self-Supervised Learning for Autonomous Machine Intelligence** *(Upcoming Survey Paper)*  
+  Critically analyzing latent-space predictive objectives, abstraction mechanisms, and temporal generalization in JEPA versus generative/reconstruction-based world models.
+
+* **Early Exit in Large Language Models: Adaptive Computation for Efficient Inference** *(Ongoing Research)*  
+  Investigating layer-wise prediction confidence and dynamic early-termination mechanisms to optimize the trade-off between LLM inference latency, compute savings, and output reliability.
+
+* **Extending NepPlural: Pluralistic Value Alignment in Low-Resource & Culturally Diverse Settings** *(Planned Follow-up)*  
+  Advancing compositional persona modeling, calibrated abstention, and culturally grounded steerability protocols for underrepresented languages.
+
+---
+
+## 🛠️ Tech Stack & Research Tools
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
+
+</div>
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=AnisH1427&show_icons=true&theme=default&title_color=2563EB&icon_color=2563EB&text_color=334155&bg_color=ffffff&hide_border=false" alt="Anish's GitHub Stats" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnisH1427&layout=compact&theme=default&title_color=2563EB&text_color=334155&bg_color=ffffff&hide_border=false" alt="Top Languages" />
+</div>
 
 ## 💻 Tech Stack
 
