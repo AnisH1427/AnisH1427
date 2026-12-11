@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- Dynamic Typing Banner -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&multiline=false&width=650&height=60&lines=Hi+there%2C+I%E2%80%99m+Anish+Khatiwada+%F0%9F%91%8B;Multimodal+AI+%F0%9F%A4%96+%7C+ML+Engineer;Computer+Vision+%F0%9F%93%B9+%7C+Sports+Analytics;Building+Robust%2C+Reproducible+Pipelines" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&multiline=false&width=680&height=60&lines=Hi+there%2C+I%E2%80%99m+Anish+Khatiwada+%F0%9F%91%8B;ML+Engineer+%F0%9F%A4%96+%7C+AI+Researcher;Low-Resource+NLP+%26+Pluralistic+Alignment+%F0%9F%8C%8D;World+Models+(JEPA)+%26+Efficient+LLM+Inference" alt="Typing SVG" />
 
-<br/>
+<br />
 
-<!-- Social Badges -->
+<!-- Social & Academic Badges -->
 <a href="mailto:anishkhatioda@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
@@ -14,13 +14,17 @@
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 &nbsp;
+<a href="https://orcid.org/0009-0001-2557-7231">
+  <img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" />
+</a>
+&nbsp;
 <a href="https://github.com/AnisH1427">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 
-<br/><br/>
+<br /><br />
 
-<!-- Profile views counter -->
+<!-- Profile Views Counter -->
 <img src="https://komarev.com/ghpvc/?username=AnisH1427&label=Profile+Views&color=2563EB&style=flat-square" alt="Profile Views" />
 
 </div>
@@ -29,7 +33,9 @@
 
 ## 👤 About Me
 
-I am a **Machine Learning Engineer & Researcher** bridging the gap between rigorous academic research and production-grade engineering. My focus lies in **Computer Vision**, **Low-Resource Language Processing**, and **Multimodal NLP**. I am deeply passionate about advancing commonsense reasoning, cross-cultural NLP evaluation, and building reliable language technologies for underrepresented communities.
+I am a **Machine Learning Engineer & AI Researcher** focused on building reliable, computationally efficient, and culturally grounded AI systems. Currently, I engineer production **RAG and document-processing pipelines** at **LuccyAi** and serve as an **Academic Tutor (AI & Machine Learning)** at **Herald College Kathmandu**.
+
+My research spans **Low-Resource NLP (Nepali & Devanagari)**, **Pluralistic Value Alignment**, **Multimodal AI**, and **Efficient LLM Inference**—with accepted publications at **AACL 2026 (PlurVA-LLM)**, **LREC 2026 (CHiPSAL)**, and the **Apex Journal of Business and Management**.
 
 ```python
 from dataclasses import dataclass, field
@@ -37,14 +43,22 @@ from typing import List
 
 @dataclass
 class AnishKhatiwada:
-    roles: List[str] = field(default_factory=lambda: ["ML Engineer", "NLP Researcher", "Educator"])
-    focus: List[str] = field(default_factory=lambda: ["Multimodal AI", "Low-Resource NLP", "CV Analytics"])
-    language: str = "Nepali & English NLP"
-    current_obsessions: str = "Reproducible CV Pipelines · RAG Systems · Distributed Architectures"
-    fun_fact: str = "I teach AI by day and research it by night 🌙"
+    roles: List[str] = field(default_factory=lambda: [
+        "ML Engineer @ LuccyAi",
+        "AI & ML Tutor @ Herald College Kathmandu",
+        "Independent AI Researcher"
+    ])
+    research_interests: List[str] = field(default_factory=lambda: [
+        "Low-Resource NLP & Cultural Alignment",
+        "Latent-Space World Models (JEPA)",
+        "Adaptive Computation & LLM Early-Exit",
+        "Multimodal Hate Speech & OCR"
+    ])
+    orcid: str = "0009-0001-2557-7231"
+    fun_fact: str = "I teach ML foundations by day and explore world models & low-resource LLMs by night 🌙"
 
     def say_hi(self) -> str:
-        return "Thanks for dropping by! Let's build something meaningful together."
+        return "Thanks for dropping by! Always open to research collaborations in NLP, Alignment & Efficient AI."
 
 if __name__ == "__main__":
     me = AnishKhatiwada()
