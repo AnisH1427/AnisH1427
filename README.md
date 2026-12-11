@@ -74,7 +74,7 @@ if __name__ == "__main__":
 - 📝 **Research** — Co-authoring a comprehensive review paper on Natural Language Processing for the Nepali language, pushing the boundaries of low-resource NLP and LLM pluralistic alignment.
 ---
 
-## 🏆 Key Achievements & Publications
+## 🏆 Key Publications
 
 <table>
   <tr>
