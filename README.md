@@ -72,9 +72,6 @@ if __name__ == "__main__":
 - 🏢 **Machine Learning Engineer @ LuccyAI** — Building robust RAG-based NLP systems, mitigating LLM hallucinations, and engineering scalable document processing pipelines using advanced OCR.
 - 🎓 **Academic Tutor @ Herald College Kathmandu** — Teaching advanced AI/ML modules and complex systems. Mentoring final-year Computer Science students in Python, Deep Learning, and system design.
 - 📝 **Research** — Co-authoring a comprehensive review paper on Natural Language Processing for the Nepali language, pushing the boundaries of low-resource NLP and LLM pluralistic alignment.
-- ⚙️ **Sports Analytics** — Engineering deterministic, multiprocessing video ingestion pipelines for high-speed sports tracking.
-- 🏆 **LoViF 2026 Challenge on AIGC Image Compression @ ECCV (European Conference on Computer Vision) 2026**
-
 ---
 
 ## 🏆 Key Achievements & Publications
